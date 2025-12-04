@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "c3fbc0df-8cf6-4dc2-97b5-ccd3f3f6e16f",
+    "username": "Olivia Taylor",
+    "email": "willow.robinson@example.com",
+    "password": "ipsum dolor"
+  },
+  {
+    "userId": "b7d12fe5-77f8-4917-a3fa-c42ff329860e",
+    "username": "Charlie Jackson",
+    "email": "olivia.jones@sample.co",
+    "password": "consectetur sed"
+  },
+  {
+    "userId": "25a22069-2352-49c6-b1cc-d593f22348f2",
+    "username": "Olivia Jones",
+    "email": "george.thompson@demo.io",
+    "password": "sed ipsum"
+  },
+  {
+    "userId": "4524e8d4-de65-4644-909f-4de5977aea9d",
+    "username": "Liam White",
+    "email": "mia.smith@mail.net",
+    "password": "amet ipsum"
+  },
+  {
+    "userId": "1ca4b36c-0bbc-43c5-bdb8-836769f29d10",
+    "username": "Alice Thompson",
+    "email": "kyle.wilson@example.com",
+    "password": "incididunt ipsum"
+  }
+]
