@@ -1,0 +1,34 @@
+Swal.fire({
+      text: "Question title is required!!",
+      confirmButtonColor: "#ffc107",
+      icon: "error",
+    });
+
+    // 
+
+
+        <script>
+        function confirmDelete(id) {
+            const modal = new bootstrap.Modal(document.getElementById('deleteModal'));
+            document.getElementById('confirmDeleteBtn').onclick = function () {
+                console.log('Deleting form:', id);
+                modal.hide();
+                // Add actual delete logic here
+            };
+            modal.show();
+        }
+    </script>
+
+<button class="btn btn-sm btn-outline-success" title="Activate">
+                  <i class="bi bi-play-circle"></i> Activate
+              </button>
+
+
+
+
+
+<!-- 
+ -->
+<span class="badge bg-secondary d-inline-flex align-items-center">
+                                        <i class="bi bi-x-circle me-1"></i>Inactive
+                                    </span>
